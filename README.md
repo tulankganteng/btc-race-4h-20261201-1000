@@ -1,8 +1,8 @@
 # BTC Scalp Race Bot — dip-ladder + exact-DP dev schedule
 
-[![make.fun](https://img.shields.io/badge/make.fun-btc--race--4h--20261201--1000-blue)](https://make.fun/competitions/btc-race-4h-20261201-1000)
-[![Python 3.13](https://img.shields.io/badge/python-3.13-brightgreen)](https://www.python.org/downloads/release/python-3130/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![make.fun](https://make.fun/badge/btc-race-4h-20261201-1000.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000)
+[![Rank](https://make.fun/badge/btc-race-4h-20261201-1000/tulankganteng/btc-race-4h-20261201-1000/rank.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000)
+[![Reward](https://make.fun/badge/btc-race-4h-20261201-1000/tulankganteng/btc-race-4h-20261201-1000/reward.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000)
 
 A trading bot for the make.fun **BTC scalp race on 1-minute bars**
 (`btc-race-4h-20261201-1000`, $100 across 50 places). It trades Coinbase
